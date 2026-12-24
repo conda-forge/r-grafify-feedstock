@@ -3,7 +3,7 @@
 
 package:
   name: r-grafify
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b27415db101e736c4e404adaf6fdb21f212abcaf935ade244278c20f52c71518
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
